@@ -5,6 +5,7 @@ Expresso Roadmap
 Q: how easy developing experience can expresso provide
 </summary>
 
+A: This easy 👇🏻
 ```(go)
 // Hello World example
 package main
@@ -29,7 +30,7 @@ func HelloWorld(req *expresso.Request, res expresso.Response) {
 		"status": "success",
 		"data":   "Hello world",
 	}
-	res.JSON(data)
+	res.Send(data)
 }
 ```
 
