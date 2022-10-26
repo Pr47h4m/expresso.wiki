@@ -1,6 +1,10 @@
 Expresso Roadmap
 
+<details>
+<summary>
 Q: how easy developing experience can expresso provide
+</summary>
+
 ```(go)
 // Hello World example
 package main
@@ -27,5 +31,6 @@ func HelloWorld(req *expresso.Request, res expresso.Response) {
 	}
 	res.JSON(data)
 }
-
 ```
+
+</details>
